@@ -19,8 +19,8 @@ A useful report says:
 
 ## What to expect
 
-This project is maintained by one person in his spare time. You will get an answer, but it can take a few days.
+This project is maintained by one person in his spare time. Reports are usually answered within a week. If you have had no answer after two weeks, please send a reminder in the same report.
 
-A confirmed vulnerability is fixed in a new release. The report is then published as a security advisory, and you are credited in it if you wish.
+A confirmed vulnerability is fixed in a new release, and the fix is described in its release notes. A security advisory is published when users need to be warned to update. You are credited if you wish.
 
 Reports produced by automated tools are welcome when the finding was reproduced. Please say how it was verified.
